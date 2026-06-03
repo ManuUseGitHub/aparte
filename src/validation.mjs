@@ -1,7 +1,7 @@
 import kleur from "kleur";
-import { shouldLog } from "../../aparte-core/src/log.mjs";
 import path from "node:path";
 import fs from "node:fs";
+import { shouldLog } from "aparte-core";
 
 export const validateNodeProject = (options,projectRoot) => {
 	if (!fs.existsSync(path.join(projectRoot, "package.json"))) {

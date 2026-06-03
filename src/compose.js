@@ -2,7 +2,6 @@ const { readFileSync, readdirSync, writeFileSync } = require("fs");
 const { join, parse } = require("path");
 const { green } = require("kleur");
 
-const { jsonToHash } = require("../../aparte-core/src/hash.mjs");
 const {
 	buildLeafRegistry,
 	getNullOrEmptyLeafPathsWithVariants,
@@ -10,7 +9,8 @@ const {
 	convertToRegistryType,
 	writeEvents,
 	writeBranches,
-} = require("../../aparte-core/src/composition.mjs");
+	jsonToHash,
+} = require("aparte-core");
 
 // Read stdin
 const input = readFileSync(0, "utf8").trim();
