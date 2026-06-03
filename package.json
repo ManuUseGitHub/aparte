@@ -1,0 +1,24 @@
+{
+  "name": "aparte-cli",
+  "version": "1.0.0",
+  "description": "Helps event-driven communication with type-safe message discovery, YAML-powered registries, and IDE IntelliSense",
+  "license": "MIT",
+  "author": "jean luc emmanuel VERHANNEMAN",
+  "type": "commonjs",
+  "bin": {
+    "aparte-cli": "./bin/aparte.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "chalk": "^5.6.2",
+    "js-yaml": "^4.1.1",
+    "kleur": "^4.1.5",
+    "typescript": "~5.4.2"
+  },
+  "dependencies": {
+    "reargv": "^1.0.2"
+  }
+}
