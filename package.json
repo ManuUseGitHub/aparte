@@ -1,12 +1,40 @@
 {
   "name": "aparte-cli",
   "version": "1.0.0",
-  "description": "Helps event-driven communication with type-safe message discovery, YAML-powered registries, and IDE IntelliSense",
+  "description": "Generate strongly typed event registries, builders and IntelliSense-driven event messaging from YAML schemes.",
+  "keywords": [
+    "eventbus",
+    "event-bus",
+    "events",
+    "event-driven",
+    "event-driven-architecture",
+    "message-bus",
+    "messaging",
+    "pubsub",
+    "publish-subscribe",
+    "typescript",
+    "yaml",
+    "codegen",
+    "code-generation",
+    "registry",
+    "schema",
+    "cli",
+    "developer-tools",
+    "intellisense",
+    "autocomplete",
+    "strongly-typed",
+    "type-safe"
+  ],
+  "homepage": "https://www.npmjs.com/package/aparte-cli",
   "license": "MIT",
   "author": "jean luc emmanuel VERHANNEMAN",
   "type": "commonjs",
   "bin": {
     "aparte-cli": "./bin/aparte.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ManuUseGitHub/aparte-cli"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -16,8 +44,7 @@
     "aparte-core": "^1.0.0",
     "chalk": "^5.6.2",
     "js-yaml": "^4.1.1",
-    "kleur": "^4.1.5",
-    "typescript": "~5.4.2"
+    "kleur": "^4.1.5"
   },
   "dependencies": {
     "reargv": "^1.0.2"
